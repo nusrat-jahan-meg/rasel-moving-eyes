@@ -1,0 +1,157 @@
+
+.ascii-app {
+  min-height: 100vh;
+  background: #050505;
+  color: #e8e8e8;
+  padding: 25px;
+  font-family: Consolas, monospace;
+}
+
+.ascii-preview {
+  position: relative;
+  overflow: hidden;
+  cursor: crosshair;
+}
+
+.ascii-preview canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+}
+
+
+.ascii-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-bottom: 1px solid #292929;
+padding-bottom: 20px;
+margin-bottom: 25px;
+}
+
+.ascii-header h1 {
+color: white;
+letter-spacing: 3px;
+}
+
+.ascii-header h1 span {
+color: #ffb000;
+}
+
+.ascii-header p {
+color: #777;
+font-size: 11px;
+margin-top: 7px;
+}
+
+.live-status {
+color: #00ff66;
+font-size: 12px;
+}
+
+.ascii-workspace {
+display: grid;
+grid-template-columns: minmax(0, 1fr) 280px;
+gap: 25px;
+align-items: start;
+}
+
+.ascii-preview {
+background: #000;
+border: 1px solid #292929;
+padding: 10px;
+overflow: hidden;
+}
+
+.ascii-preview canvas {
+width: 100%;
+height: auto;
+display: block;
+}
+
+.ascii-controls {
+background: #101010;
+border: 1px solid #292929;
+padding: 20px;
+}
+
+.ascii-controls h2 {
+color: #ffb000;
+font-size: 15px;
+margin-bottom: 25px;
+}
+
+.ascii-controls label {
+display: block;
+font-size: 11px;
+color: #aaa;
+margin-bottom: 22px;
+}
+
+.ascii-controls input,
+.ascii-controls select {
+display: block;
+width: 100%;
+margin-top: 12px;
+cursor: pointer;
+}
+
+.ascii-controls input {
+accent-color: #ffb000;
+}
+
+.ascii-controls select {
+background: #080808;
+color: white;
+border: 1px solid #444;
+padding: 10px;
+}
+
+.ascii-controls button {
+width: 100%;
+padding: 12px;
+background: #ffb000;
+border: none;
+color: black;
+font-weight: bold;
+cursor: pointer;
+margin-top: 10px;
+}
+
+.ascii-controls button:hover {
+background: #ffd46c;
+}
+
+.ascii-controls .reset-btn {
+background: transparent;
+color: #ffb000;
+border: 1px solid #ffb000;
+}
+
+.loading-text,
+.ascii-error {
+text-align: center;
+padding: 30px;
+color: #ffb000;
+}
+
+.ascii-error {
+color: #ff6b6b;
+}
+
+@media (max-width: 850px) {
+.ascii-workspace {
+grid-template-columns: 1fr;
+}
+}
+
+@media (max-width: 500px) {
+.ascii-app {
+padding: 12px;
+}
+
+.ascii-header h1 {
+font-size: 20px;
+}
+}
